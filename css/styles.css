@@ -183,7 +183,8 @@ pre { margin: 0; }
 .ticks li::before { content: "→"; position: absolute; left: 0; color: var(--accent); font-family: var(--mono); }
 
 /* Cards */
-.cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+@media (max-width: 1180px) { .cards { grid-template-columns: repeat(2, 1fr); } }
 .card { background: var(--bg-2); border: 1px solid var(--line-soft); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; transition: border-color var(--dur-ui), transform var(--dur-ui) var(--ease-out-strong); }
 .card-term { padding: 22px 22px; font-size: 0.74rem; line-height: 1.75; color: #bdbdc4; background: #0d0d0f; border-bottom: 1px solid var(--line-soft); white-space: pre; overflow: hidden; min-height: 176px; }
 .card-body { padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1; }

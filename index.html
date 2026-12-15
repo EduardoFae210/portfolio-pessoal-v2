@@ -162,6 +162,20 @@ inglês  → B2 (CEFR)
           </article>
 
           <article class="card" data-reveal>
+            <pre class="card-term mono" aria-hidden="true"><span class="c">$</span> python -m src.prever folha.jpg
+  → Ferrugem comum <span class="ok">(98% de confiança)</span>
+<span class="c">$</span> python -m src.treinar
+SVM (RBF)  acurácia teste 0.945
+<span class="warn">cercosporiose × helmintosporiose</span></pre>
+            <div class="card-body">
+              <p class="mono tag">Python · scikit-learn · IA</p>
+              <h3>Doenças em Folhas de Milho</h3>
+              <p>Classifica ferrugem, helmintosporiose e cercosporiose com características de cor e textura (LBP). Compara kNN, Random Forest e SVM: 94,5% de acurácia em 771 imagens de teste.</p>
+              <a class="link" href="https://github.com/EduardoFae210/classificador-doencas-milho" target="_blank" rel="noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
             <pre class="card-term mono" aria-hidden="true"><span class="c">$</span> ./tech-store
 [1] Produtos   [2] Vendas
 [3] Estoque    [4] Resumo
@@ -203,6 +217,20 @@ busca n=20000 → lista 41µs · hash 23ns</pre>
               <h3>Estruturas de Dados do zero</h3>
               <p>Lista, pilha, fila, árvore de busca e tabela hash sem STL, com 69 testes, verificação de memória com AddressSanitizer e benchmark que mostra O(n), O(log n) e O(1) na prática.</p>
               <a class="link" href="https://github.com/EduardoFae210/estruturas-de-dados-cpp" target="_blank" rel="noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card" data-reveal>
+            <pre class="card-term mono" aria-hidden="true"><span class="c">$</span> ./inventario
+buscar código: 1042
+Notebook · Lab 2
+status: <span class="ok">em uso</span>
+────────────────────
+ativos 18 · manutenção 2</pre>
+            <div class="card-body">
+              <p class="mono tag">C++</p>
+              <h3>Inventário de TI</h3>
+              <p>Aplicação de terminal para cadastrar, buscar, filtrar e atualizar o status de equipamentos, com validação de entradas e resumo por status.</p>
+              <a class="link" href="https://github.com/EduardoFae210/inventario-ti-cpp" target="_blank" rel="noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
             </div>
           </article>
         </div>
@@ -264,7 +292,7 @@ busca n=20000 → lista 41µs · hash 23ns</pre>
         <div class="roadmap">
           <div class="road" data-reveal><span class="mono pill">C++</span><h3>Árvore AVL e grafos</h3><p>Árvore auto-balanceada comparada com a ABB no benchmark, heap e buscas em grafo (BFS e DFS).</p></div>
           <div class="road" data-reveal><span class="mono pill">Python · Web</span><h3>Deploy da API com gráfico</h3><p>Publicar a API de cotações com dados reais e um painel que desenha a média móvel.</p></div>
-          <div class="road" data-reveal><span class="mono pill">IA</span><h3>Classificador de imagens</h3><p>Identificação de doenças em folhas a partir de fotos, aplicando Fundamentos de IA.</p></div>
+          <div class="road" data-reveal><span class="mono pill">IA</span><h3>Rede neural vs. SVM</h3><p>Transfer learning (MobileNet) no classificador de folhas e teste com fotos de lavoura da região.</p></div>
         </div>
       </div>
     </section>
