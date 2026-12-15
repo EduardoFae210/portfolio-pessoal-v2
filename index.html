@@ -141,11 +141,26 @@ inglês  → B2 (CEFR)
     <section class="section section-tight">
       <div class="container">
         <div class="section-head">
-          <p class="mono label" data-reveal>02 — Projetos acadêmicos</p>
+          <p class="mono label" data-reveal>02 — Projetos pessoais e acadêmicos</p>
           <h2 class="section-title" data-split>Fundamentos <em>em código.</em></h2>
         </div>
 
         <div class="cards">
+          <article class="card" data-reveal>
+            <pre class="card-term mono" aria-hidden="true"><span class="c">$</span> curl /cotacoes/soja/estatisticas
+{ "quantidade": 171,
+  "media": "114.75",
+  "variacao_percentual": "-12.28" }
+<span class="c">$</span> pytest -q
+<span class="ok">18 passed</span> · SQLite + PostgreSQL</pre>
+            <div class="card-body">
+              <p class="mono tag">Python · FastAPI · PostgreSQL · Docker</p>
+              <h3>API de Cotações de Grãos</h3>
+              <p>API REST de preços de soja, milho e trigo por praça, com estatísticas e média móvel calculada no banco com window function. Testada em SQLite e PostgreSQL no CI.</p>
+              <a class="link" href="https://github.com/EduardoFae210/api-cotacoes-graos" target="_blank" rel="noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
           <article class="card" data-reveal>
             <pre class="card-term mono" aria-hidden="true"><span class="c">$</span> ./tech-store
 [1] Produtos   [2] Vendas
@@ -248,7 +263,7 @@ busca n=20000 → lista 41µs · hash 23ns</pre>
         </div>
         <div class="roadmap">
           <div class="road" data-reveal><span class="mono pill">C++</span><h3>Árvore AVL e grafos</h3><p>Árvore auto-balanceada comparada com a ABB no benchmark, heap e buscas em grafo (BFS e DFS).</p></div>
-          <div class="road" data-reveal><span class="mono pill">Python · PostgreSQL</span><h3>API de cotações de grãos</h3><p>API REST com dados públicos, testes, Docker e integração contínua no GitHub Actions.</p></div>
+          <div class="road" data-reveal><span class="mono pill">Python · Web</span><h3>Deploy da API com gráfico</h3><p>Publicar a API de cotações com dados reais e um painel que desenha a média móvel.</p></div>
           <div class="road" data-reveal><span class="mono pill">IA</span><h3>Classificador de imagens</h3><p>Identificação de doenças em folhas a partir de fotos, aplicando Fundamentos de IA.</p></div>
         </div>
       </div>
