@@ -295,3 +295,14 @@ html.motion-ready [data-reveal], html.motion-ready [data-split], html.motion-rea
   .contact-links { gap: 20px; flex-wrap: wrap; }
   .footer { flex-direction: column; gap: 8px; }
 }
+
+/* Segundo destaque: imagem à direita, ações lado a lado */
+.feature + .feature { margin-top: 120px; }
+.feature-invertido .feature-media { order: 2; }
+.feature-acoes { display: flex; flex-wrap: wrap; gap: 10px; }
+.feature-invertido .feature-media { padding-bottom: 0; }
+.feature-invertido .browser-front { width: 100%; }
+@media (max-width: 900px) {
+  .feature-invertido .feature-media { order: 0; }
+  .feature + .feature { margin-top: 80px; }
+}

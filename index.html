@@ -57,7 +57,7 @@
           <h1 class="hero-title" data-split>Eduardo Faé Zanchet</h1>
           <p class="hero-sub" data-reveal>Ciência da Computação, <em>do algoritmo à produção.</em></p>
           <p class="hero-text" data-reveal>
-            Estudante na UPF construindo software com C++, Python, SQL e web. Levo o que aprendo em algoritmos, estruturas de dados e banco de dados para projetos que funcionam de verdade, incluindo um e-commerce publicado e em produção.
+            Estudante na UPF construindo software com C++, Python, SQL e web. Levo o que aprendo em algoritmos, estruturas de dados, compiladores e banco de dados para projetos que funcionam de verdade, de uma linguagem de programação própria a aplicações web no ar.
           </p>
           <div class="hero-actions" data-reveal>
             <a class="btn btn-primary" href="#projetos">Ver projetos <span aria-hidden="true">↓</span></a>
@@ -95,8 +95,8 @@ inglês  → B2 (CEFR)
     </section>
 
     <section class="stats container" aria-label="Destaques">
-      <div class="stat" data-reveal><strong>1</strong><span>e-commerce publicado e em produção</span></div>
-      <div class="stat" data-reveal><strong>1.800+</strong><span>produtos no catálogo da Gold Imports</span></div>
+      <div class="stat" data-reveal><strong>2</strong><span>aplicações no ar: e-commerce e app full-stack</span></div>
+      <div class="stat" data-reveal><strong>170+</strong><span>testes automatizados nos meus projetos</span></div>
       <div class="stat" data-reveal><strong>11</strong><span>disciplinas de CC concluídas</span></div>
       <div class="stat" data-reveal><strong>B2</strong><span>inglês no CEFR (nota 9,4 na UPF)</span></div>
     </section>
@@ -104,8 +104,8 @@ inglês  → B2 (CEFR)
     <section class="section" id="projetos">
       <div class="container">
         <div class="section-head">
-          <p class="mono label" data-reveal>01 — Projeto em destaque</p>
-          <h2 class="section-title" data-split>Um e-commerce real, <em>no ar.</em></h2>
+          <p class="mono label" data-reveal>01 — Projetos em destaque</p>
+          <h2 class="section-title" data-split>Software real, <em>no ar.</em></h2>
         </div>
 
         <article class="feature">
@@ -135,6 +135,33 @@ inglês  → B2 (CEFR)
             <a class="btn btn-primary" href="https://goldimportss.com.br" target="_blank" rel="noreferrer" data-reveal>Abrir o site <span aria-hidden="true">↗</span></a>
           </div>
         </article>
+
+        <article class="feature feature-invertido">
+          <div class="feature-media">
+            <div class="browser browser-front" data-reveal>
+              <div class="browser-bar"><i></i><i></i><i></i><span>eduardofae210.github.io/grana-app</span></div>
+              <img src="assets/grana-painel.jpg" alt="Painel do Grana com resumo do mês, gráfico e transações" width="800" height="500" loading="lazy">
+            </div>
+          </div>
+
+          <div class="feature-body">
+            <div class="chips" data-reveal>
+              <span>React · TypeScript</span><span>Node · Express</span><span>JWT</span><span>SQLite</span>
+            </div>
+            <h3 data-reveal>Grana — finanças pessoais</h3>
+            <p data-reveal>Aplicação full-stack para registrar receitas e despesas e entender para onde o dinheiro vai. Front em React, API REST em Node com login e testes nas duas pontas.</p>
+            <ul class="ticks" data-reveal>
+              <li>Cadastro e login com bcrypt e token JWT, com limite de tentativas</li>
+              <li>Resumo do mês, gastos por categoria e gráfico SVG dos últimos 6 meses</li>
+              <li>Valores em centavos inteiros e isolamento total entre usuários</li>
+              <li>22 testes (Vitest, Supertest e Testing Library) e deploy automático</li>
+            </ul>
+            <div class="feature-acoes" data-reveal>
+              <a class="btn btn-primary" href="https://eduardofae210.github.io/grana-app/" target="_blank" rel="noreferrer">Abrir a demonstração <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="https://github.com/EduardoFae210/grana-app" target="_blank" rel="noreferrer">Código <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -146,6 +173,49 @@ inglês  → B2 (CEFR)
         </div>
 
         <div class="cards">
+          <article class="card" data-reveal>
+            <pre class="card-term mono" aria-hidden="true"><span class="c">$</span> python -m calango
+&gt;&gt;&gt; funcao dobro(n) {
+...   retorne n * 2
+... }
+&gt;&gt;&gt; dobro(21)
+<span class="ok">42</span></pre>
+            <div class="card-body">
+              <p class="mono tag">Python · Compiladores</p>
+              <h3>Calango — linguagem em português</h3>
+              <p>Interpretador feito do zero: análise léxica, parser de descida recursiva, árvore sintática, escopos, recursão e closures. 40 testes no Python 3.11 a 3.13.</p>
+              <a class="link" href="https://github.com/EduardoFae210/calango-lang" target="_blank" rel="noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card" data-reveal>
+            <pre class="card-term mono" aria-hidden="true"><span class="c">$</span> huffman compactar log.txt log.huf
+313798 → 187631 bytes <span class="ok">(59.8%)</span>
+<span class="c">$</span> huffman analisar fonte.cpp
+' '   1696   00
+a      456   1000
+entropia 4.881 · huffman <span class="ok">4.923</span></pre>
+            <div class="card-body">
+              <p class="mono tag">C++ · Algoritmos</p>
+              <h3>Compressor Huffman</h3>
+              <p>Compacta e descompacta qualquer arquivo: árvore com fila de prioridade, manipulação de bits e formato .huf próprio. Fica a menos de 1% da entropia.</p>
+              <a class="link" href="https://github.com/EduardoFae210/huffman-cpp" target="_blank" rel="noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <pre class="card-term mono" aria-hidden="true"><span class="c">$</span> make testes
+Lista encadeada · Pilha · Fila
+Árvore binária · Tabela hash
+<span class="ok">69/69 testes passaram</span>
+<span class="c">$</span> make benchmark
+busca n=20000 → lista 41µs · hash 23ns</pre>
+            <div class="card-body">
+              <p class="mono tag">C++ · Testes · CI</p>
+              <h3>Estruturas de Dados do zero</h3>
+              <p>Lista, pilha, fila, árvore de busca e tabela hash sem STL, com 69 testes, verificação de memória com AddressSanitizer e benchmark que mostra O(n), O(log n) e O(1) na prática.</p>
+              <a class="link" href="https://github.com/EduardoFae210/estruturas-de-dados-cpp" target="_blank" rel="noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
           <article class="card" data-reveal>
             <pre class="card-term mono" aria-hidden="true"><span class="c">$</span> curl /cotacoes/soja/estatisticas
 { "quantidade": 171,
@@ -187,50 +257,6 @@ estoque baixo . <span class="warn">3 itens</span></pre>
               <h3>Tech Store System</h3>
               <p>Gestão de loja de informática: produtos, clientes, vendas com vários itens, controle de estoque e faturamento. Banco modelado do conceitual ao físico, com N:N e chave composta.</p>
               <a class="link" href="https://github.com/EduardoFae210/tech-store-system" target="_blank" rel="noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-
-          <article class="card" data-reveal>
-            <pre class="card-term mono" aria-hidden="true"><span class="c">$</span> ./turmatrack --ranking
-#1  Ana     9.3  <span class="ok">aprovada</span>
-#2  Bruno   8.7  <span class="ok">aprovado</span>
-#3  Carla   6.1  <span class="warn">recuperação</span>
-média geral → 8.0
-aprovados   → 67%</pre>
-            <div class="card-body">
-              <p class="mono tag">C++</p>
-              <h3>TurmaTrack</h3>
-              <p>Acompanha o desempenho de uma turma: notas em matriz, médias, situação acadêmica e ranking ordenado com Bubble Sort implementado à mão.</p>
-              <a class="link" href="https://github.com/EduardoFae210/turma-track-cpp" target="_blank" rel="noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-
-          <article class="card" data-reveal>
-            <pre class="card-term mono" aria-hidden="true"><span class="c">$</span> make testes
-Lista encadeada · Pilha · Fila
-Árvore binária · Tabela hash
-<span class="ok">69/69 testes passaram</span>
-<span class="c">$</span> make benchmark
-busca n=20000 → lista 41µs · hash 23ns</pre>
-            <div class="card-body">
-              <p class="mono tag">C++ · Testes · CI</p>
-              <h3>Estruturas de Dados do zero</h3>
-              <p>Lista, pilha, fila, árvore de busca e tabela hash sem STL, com 69 testes, verificação de memória com AddressSanitizer e benchmark que mostra O(n), O(log n) e O(1) na prática.</p>
-              <a class="link" href="https://github.com/EduardoFae210/estruturas-de-dados-cpp" target="_blank" rel="noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="card" data-reveal>
-            <pre class="card-term mono" aria-hidden="true"><span class="c">$</span> ./inventario
-buscar código: 1042
-Notebook · Lab 2
-status: <span class="ok">em uso</span>
-────────────────────
-ativos 18 · manutenção 2</pre>
-            <div class="card-body">
-              <p class="mono tag">C++</p>
-              <h3>Inventário de TI</h3>
-              <p>Aplicação de terminal para cadastrar, buscar, filtrar e atualizar o status de equipamentos, com validação de entradas e resumo por status.</p>
-              <a class="link" href="https://github.com/EduardoFae210/inventario-ti-cpp" target="_blank" rel="noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
             </div>
           </article>
         </div>
@@ -291,8 +317,8 @@ ativos 18 · manutenção 2</pre>
         </div>
         <div class="roadmap">
           <div class="road" data-reveal><span class="mono pill">C++</span><h3>Árvore AVL e grafos</h3><p>Árvore auto-balanceada comparada com a ABB no benchmark, heap e buscas em grafo (BFS e DFS).</p></div>
-          <div class="road" data-reveal><span class="mono pill">Python · Web</span><h3>Deploy da API com gráfico</h3><p>Publicar a API de cotações com dados reais e um painel que desenha a média móvel.</p></div>
-          <div class="road" data-reveal><span class="mono pill">IA</span><h3>Rede neural vs. SVM</h3><p>Transfer learning (MobileNet) no classificador de folhas e teste com fotos de lavoura da região.</p></div>
+          <div class="road" data-reveal><span class="mono pill">Python</span><h3>Máquina virtual do Calango</h3><p>Compilar a linguagem para bytecode e executar numa máquina de pilha, medindo o ganho de desempenho.</p></div>
+          <div class="road" data-reveal><span class="mono pill">Full-stack</span><h3>Grana em produção</h3><p>Deploy da API com PostgreSQL, metas de gasto por categoria e exportação em CSV.</p></div>
         </div>
       </div>
     </section>
