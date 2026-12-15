@@ -3,216 +3,278 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eduardo Faé Zanchet | Ciência da Computação</title>
   <meta name="description" content="Eduardo Faé Zanchet, estudante de Ciência da Computação na UPF. Projetos em C++, PostgreSQL e web, incluindo um e-commerce em produção.">
+  <meta name="theme-color" content="#0a0a0b">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Eduardo Faé Zanchet | Portfólio">
-  <meta property="og:description" content="Projetos em C++, PostgreSQL e web — do terminal a um e-commerce em produção.">
+  <meta property="og:title" content="Eduardo Faé Zanchet | Ciência da Computação">
+  <meta property="og:description" content="Do algoritmo à produção: projetos em C++, PostgreSQL e web, incluindo um e-commerce no ar.">
   <meta property="og:url" content="https://eduardofae210.github.io/portfolio-pessoal-v2/">
   <meta property="og:image" content="https://eduardofae210.github.io/portfolio-pessoal-v2/portfolio-featured.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="627">
   <meta name="twitter:card" content="summary_large_image">
-  
-  <title>Eduardo Faé Zanchet | Portfólio</title>
+  <link rel="icon" href="assets/eduardo-avatar.jpg">
+  <link rel="preload" href="fonts/geist-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
+  <script>
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion-ok');
+  </script>
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/vendor/SplitText.min.js" defer></script>
+  <script src="js/vendor/lenis.min.js" defer></script>
   <script src="js/script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 
-  <header class="header">
+  <header class="header" data-header>
     <nav class="nav container" aria-label="Navegação principal">
-      <a class="brand" href="#inicio" aria-label="Início">EFZ<span>.</span></a>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
-        <span></span><span></span><span></span>
-      </button>
+      <a class="brand" href="#inicio" aria-label="Início">
+        <img src="assets/eduardo-avatar.jpg" alt="" width="32" height="32">
+        <span>Eduardo Faé</span>
+      </a>
       <div class="nav-links" id="menu">
-        <a href="#sobre">Sobre</a>
-        <a href="#habilidades">Habilidades</a>
         <a href="#projetos">Projetos</a>
         <a href="#formacao">Formação</a>
+        <a href="#proximos">Próximos passos</a>
         <a href="#contato">Contato</a>
       </div>
-      <button class="theme-button" type="button" aria-label="Alternar tema" title="Alternar tema">☾</button>
+      <a class="nav-cta" href="mailto:eduardofae21@gmail.com"><span class="dot"></span>Aberto a estágio</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
     </nav>
   </header>
 
   <main id="conteudo">
     <section class="hero" id="inicio">
+      <div class="hero-glow" aria-hidden="true"></div>
       <div class="container hero-grid">
-        <div>
-          <p class="eyebrow">Olá, meu nome é</p>
-          <h1>Eduardo Faé Zanchet</h1>
-          <p class="hero-title">Estudante de Ciência da Computação construindo software com C++, Python, SQL e web.</p>
-          <p class="hero-text">
-            Transformo o que estudo na UPF — algoritmos, estruturas de dados e banco de dados — em projetos que funcionam: de sistemas em C++ no terminal a um e-commerce publicado e em produção.
+        <div class="hero-copy">
+          <p class="mono eyebrow" data-reveal>~/passo-fundo $ whoami</p>
+          <h1 class="hero-title" data-split>Eduardo Faé Zanchet</h1>
+          <p class="hero-sub" data-reveal>Ciência da Computação, <em>do algoritmo à produção.</em></p>
+          <p class="hero-text" data-reveal>
+            Estudante na UPF construindo software com C++, Python, SQL e web. Levo o que aprendo em algoritmos, estruturas de dados e banco de dados para projetos que funcionam de verdade, incluindo um e-commerce publicado e em produção.
           </p>
-          <div class="hero-actions">
-            <a class="button primary" href="#projetos">Ver projetos</a>
-            <a class="button secondary" href="mailto:eduardofae21@gmail.com">Entrar em contato</a>
+          <div class="hero-actions" data-reveal>
+            <a class="btn btn-primary" href="#projetos">Ver projetos <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost" href="https://github.com/EduardoFae210" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/eduardofaezanchet/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
           </div>
-          <ul class="quick-info" aria-label="Informações rápidas">
-            <li>📍 Passo Fundo, RS</li>
-            <li>🎓 Ciência da Computação — UPF</li>
-            <li>🌐 Inglês B2 (CEFR)</li>
-          </ul>
         </div>
-        <div class="profile-card" aria-label="Resumo profissional">
-          <div class="avatar" aria-hidden="true">EF</div>
-          <p class="status"><span></span> Aberto a estágio</p>
-          <h2>Desenvolvimento de Sistemas</h2>
-          <p>Manhã e tarde · presencial em Passo Fundo ou remoto.</p>
-          <div class="profile-links">
-            <a href="https://github.com/EduardoFae210" target="_blank" rel="noreferrer">GitHub</a>
-            <a href="https://www.linkedin.com/in/eduardofaezanchet/" target="_blank" rel="noreferrer">LinkedIn</a>
+
+        <div class="hero-visual">
+          <figure class="portrait" data-hero-photo>
+            <img src="assets/eduardo.jpg" alt="Foto de Eduardo Faé Zanchet" width="560" height="700">
+            <figcaption>
+              <span>UPF · 2º semestre</span>
+              <span>Passo Fundo, RS</span>
+            </figcaption>
+          </figure>
+          <div class="terminal-card" data-hero-term>
+            <div class="term-bar"><i></i><i></i><i></i><span>eduardo.sh</span></div>
+            <pre class="mono"><span class="c">$</span> cat perfil.txt
+curso   → Ciência da Computação
+foco    → Desenv. de Sistemas
+stack   → C++ · Python · SQL · Web
+inglês  → B2 (CEFR)
+<span class="ok">status  → aberto a estágio ✓</span></pre>
           </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-label="Tecnologias">
+        <div class="marquee-track">
+          <span>C++</span><span>Python</span><span>PostgreSQL</span><span>SQL</span><span>JavaScript</span><span>HTML &amp; CSS</span><span>Git</span><span>GitHub</span><span>Supabase</span><span>Cloudflare</span><span>Linux</span><span>Estruturas de Dados</span>
+          <span aria-hidden="true">C++</span><span aria-hidden="true">Python</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">SQL</span><span aria-hidden="true">JavaScript</span><span aria-hidden="true">HTML &amp; CSS</span><span aria-hidden="true">Git</span><span aria-hidden="true">GitHub</span><span aria-hidden="true">Supabase</span><span aria-hidden="true">Cloudflare</span><span aria-hidden="true">Linux</span><span aria-hidden="true">Estruturas de Dados</span>
         </div>
       </div>
     </section>
 
-    <section class="section" id="sobre">
-      <div class="container narrow">
-        <p class="section-label">Sobre mim</p>
-        <h2>Fundamentos primeiro, projeto funcionando depois.</h2>
-        <p>
-          Estou concluindo o 2º semestre de Ciência da Computação na Universidade de Passo Fundo. Meu jeito de aprender é estudar um conceito, aplicá-lo a um problema real, testar e documentar o que aprendi — por isso cada projeto aqui explica o problema, as decisões e como rodar.
-        </p>
-        <p>
-          Já publiquei um e-commerce em produção, com banco PostgreSQL no Supabase e hospedagem na Cloudflare, usando IA como apoio no desenvolvimento e revisando e testando cada entrega. Também tenho prática com montagem e manutenção de computadores. Busco um estágio em desenvolvimento para trabalhar em equipe e aprender boas práticas de engenharia.
-        </p>
-      </div>
-    </section>
-
-    <section class="section section-alt" id="habilidades">
-      <div class="container">
-        <p class="section-label">Habilidades</p>
-        <h2>O que uso nos meus projetos.</h2>
-        <div class="skills-grid">
-          <article class="skill-card">
-            <h3>C++</h3>
-            <p>Structs, vectors, matrizes, funções e passagem por referência; busca e ordenação implementadas à mão.</p>
-          </article>
-          <article class="skill-card">
-            <h3>Fundamentos</h3>
-            <p>Algoritmos, estruturas de dados, Matemática Discreta, Álgebra Linear e Fundamentos de IA.</p>
-          </article>
-          <article class="skill-card">
-            <h3>Banco de dados</h3>
-            <p>PostgreSQL: modelagem conceitual, lógica e física, PK/FK, relacionamentos N:N e consultas com JOIN.</p>
-          </article>
-          <article class="skill-card">
-            <h3>Python</h3>
-            <p>Lógica, funções, listas e dicionários; próximo passo é uma API com PostgreSQL e testes.</p>
-          </article>
-          <article class="skill-card">
-            <h3>Web</h3>
-            <p>HTML, CSS e JavaScript; sites responsivos publicados no GitHub Pages e na Cloudflare.</p>
-          </article>
-          <article class="skill-card">
-            <h3>Ferramentas</h3>
-            <p>Git, GitHub, Supabase, Cloudflare, Linux e IA (Claude, ChatGPT) para gerar, revisar e testar código.</p>
-          </article>
-        </div>
-      </div>
+    <section class="stats container" aria-label="Destaques">
+      <div class="stat" data-reveal><strong>1</strong><span>e-commerce publicado e em produção</span></div>
+      <div class="stat" data-reveal><strong>1.800+</strong><span>produtos no catálogo da Gold Imports</span></div>
+      <div class="stat" data-reveal><strong>11</strong><span>disciplinas de CC concluídas</span></div>
+      <div class="stat" data-reveal><strong>B2</strong><span>inglês no CEFR (nota 9,4 na UPF)</span></div>
     </section>
 
     <section class="section" id="projetos">
       <div class="container">
-        <p class="section-label">Projetos</p>
-        <h2>Do terminal à produção.</h2>
-        <div class="projects-grid">
-          <article class="project-card">
-            <span class="project-tag">Supabase · PostgreSQL · Cloudflare</span>
-            <h3>E-commerce Gold Imports</h3>
-            <p>Loja online de chuteiras e tênis em produção, com cerca de 40 produtos, filtros por categoria, piso e marca, e sacola finalizada pelo WhatsApp.</p>
-            <ul>
-              <li>Banco PostgreSQL no Supabase</li>
-              <li>Domínio e hospedagem na Cloudflare</li>
-              <li>Painel administrativo do catálogo</li>
-            </ul>
-            <a href="https://goldimportss.com.br" target="_blank" rel="noreferrer">Abrir site →</a>
-          </article>
-
-          <article class="project-card">
-            <span class="project-tag">C++ · PostgreSQL · JavaScript</span>
-            <h3>Tech Store System</h3>
-            <p>Gestão de uma loja de informática: produtos, clientes, vendas com vários itens, controle de estoque e resumo de faturamento.</p>
-            <ul>
-              <li>Ordenação por nome, preço e estoque</li>
-              <li>Modelo relacional com N:N e chave composta</li>
-              <li>Painel web de indicadores</li>
-            </ul>
-            <a href="https://github.com/EduardoFae210/tech-store-system" target="_blank" rel="noreferrer">Ver repositório →</a>
-          </article>
-
-          <article class="project-card">
-            <span class="project-tag">C++</span>
-            <h3>TurmaTrack</h3>
-            <p>Sistema de terminal que acompanha o desempenho de uma turma: notas, médias, situação acadêmica e ranking.</p>
-            <ul>
-              <li>Bubble Sort implementado à mão</li>
-              <li>Matriz de notas com vector</li>
-              <li>Validação de entradas</li>
-            </ul>
-            <a href="https://github.com/EduardoFae210/turma-track-cpp" target="_blank" rel="noreferrer">Ver repositório →</a>
-          </article>
-
-          <article class="project-card">
-            <span class="project-tag">C++</span>
-            <h3>Inventário de TI</h3>
-            <p>Aplicação de terminal para cadastrar, buscar, filtrar e atualizar o status de equipamentos de TI.</p>
-            <ul>
-              <li>Busca por código único</li>
-              <li>Validação de entradas</li>
-              <li>Resumo por status</li>
-            </ul>
-            <a href="https://github.com/EduardoFae210/inventario-ti-cpp" target="_blank" rel="noreferrer">Ver repositório →</a>
-          </article>
+        <div class="section-head">
+          <p class="mono label" data-reveal>01 — Projeto em destaque</p>
+          <h2 class="section-title" data-split>Um e-commerce real, <em>no ar.</em></h2>
         </div>
+
+        <article class="feature">
+          <div class="feature-media">
+            <div class="browser browser-back" data-parallax aria-hidden="true">
+              <img src="assets/gold-categorias.jpg" alt="" width="740" height="335" loading="lazy">
+            </div>
+            <div class="browser browser-front" data-reveal>
+              <div class="browser-bar"><i></i><i></i><i></i><span>goldimportss.com.br</span></div>
+              <img src="assets/gold-home.jpg" alt="Página inicial da Gold Imports" width="800" height="500" loading="lazy">
+            </div>
+          </div>
+
+          <div class="feature-body">
+            <div class="chips" data-reveal>
+              <span>Supabase · PostgreSQL</span><span>Cloudflare</span><span>React Router</span><span>WhatsApp</span>
+            </div>
+            <h3 data-reveal>Gold Imports</h3>
+            <p data-reveal>Loja de chuteiras e tênis importados, de Passo Fundo para todo o Brasil. Conduzi o projeto do levantamento de requisitos com o cliente até a publicação.</p>
+            <ul class="ticks" data-reveal>
+              <li>Catálogo com mais de 1.800 produtos e filtros por categoria, piso e marca</li>
+              <li>Banco PostgreSQL no Supabase e painel administrativo do catálogo</li>
+              <li>Domínio, hospedagem e deploy na Cloudflare</li>
+              <li>Sacola com finalização do pedido pelo WhatsApp</li>
+              <li>Desenvolvimento assistido por IA (Claude), com revisão e testes em cada entrega</li>
+            </ul>
+            <a class="btn btn-primary" href="https://goldimportss.com.br" target="_blank" rel="noreferrer" data-reveal>Abrir o site <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="section section-alt" id="formacao">
+    <section class="section section-tight">
       <div class="container">
-        <p class="section-label">Formação</p>
-        <div class="timeline">
-          <article>
-            <span>2026 — 2029 (previsão)</span>
-            <h2>Bacharelado em Ciência da Computação</h2>
-            <p>Universidade de Passo Fundo — UPF</p>
-            <p>Disciplinas concluídas: Algoritmos e Programação, Estrutura de Dados I, Banco de Dados I, Fundamentos de Inteligência Artificial, Organização de Computadores, Laboratório de Circuitos Digitais, Robótica Computacional, Web Lab, Interação Humano-Computador, Álgebra Linear e Matemática Discreta.</p>
+        <div class="section-head">
+          <p class="mono label" data-reveal>02 — Projetos acadêmicos</p>
+          <h2 class="section-title" data-split>Fundamentos <em>em código.</em></h2>
+        </div>
+
+        <div class="cards">
+          <article class="card" data-reveal>
+            <pre class="card-term mono" aria-hidden="true"><span class="c">$</span> ./tech-store
+[1] Produtos   [2] Vendas
+[3] Estoque    [4] Resumo
+<span class="c">&gt;</span> 4
+vendas ........ 128
+estoque baixo . <span class="warn">3 itens</span></pre>
+            <div class="card-body">
+              <p class="mono tag">C++ · PostgreSQL · JS</p>
+              <h3>Tech Store System</h3>
+              <p>Gestão de loja de informática: produtos, clientes, vendas com vários itens, controle de estoque e faturamento. Banco modelado do conceitual ao físico, com N:N e chave composta.</p>
+              <a class="link" href="https://github.com/EduardoFae210/tech-store-system" target="_blank" rel="noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+            </div>
           </article>
-          <article>
-            <span>Concluído</span>
-            <h2>Ensino Médio</h2>
-            <p>Colégio Marista Conceição</p>
+
+          <article class="card" data-reveal>
+            <pre class="card-term mono" aria-hidden="true"><span class="c">$</span> ./turmatrack --ranking
+#1  Ana     9.3  <span class="ok">aprovada</span>
+#2  Bruno   8.7  <span class="ok">aprovado</span>
+#3  Carla   6.1  <span class="warn">recuperação</span>
+média geral → 8.0
+aprovados   → 67%</pre>
+            <div class="card-body">
+              <p class="mono tag">C++</p>
+              <h3>TurmaTrack</h3>
+              <p>Acompanha o desempenho de uma turma: notas em matriz, médias, situação acadêmica e ranking ordenado com Bubble Sort implementado à mão.</p>
+              <a class="link" href="https://github.com/EduardoFae210/turma-track-cpp" target="_blank" rel="noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <pre class="card-term mono" aria-hidden="true"><span class="c">$</span> ./inventario
+buscar código: 1042
+Notebook · Lab 2
+status: <span class="ok">em uso</span>
+────────────────────
+ativos 18 · manutenção 2</pre>
+            <div class="card-body">
+              <p class="mono tag">C++</p>
+              <h3>Inventário de TI</h3>
+              <p>Aplicação de terminal para cadastrar, buscar, filtrar e atualizar o status de equipamentos, com validação de entradas e resumo por status.</p>
+              <a class="link" href="https://github.com/EduardoFae210/inventario-ti-cpp" target="_blank" rel="noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section contact" id="contato">
-      <div class="container contact-grid">
-        <div>
-          <p class="section-label">Contato</p>
-          <h2>Vamos conversar sobre uma oportunidade?</h2>
-          <p>Tenho disponibilidade de manhã e à tarde e posso atuar presencialmente em Passo Fundo ou remotamente.</p>
+    <section class="section section-tight">
+      <div class="container">
+        <div class="section-head">
+          <p class="mono label" data-reveal>03 — Como eu trabalho</p>
+          <h2 class="section-title" data-split>Entender, construir, <em>provar.</em></h2>
         </div>
-        <div class="contact-card">
-          <a href="mailto:eduardofae21@gmail.com">eduardofae21@gmail.com</a>
-          <button class="copy-button" type="button" data-email="eduardofae21@gmail.com">Copiar e-mail</button>
-          <a href="https://www.linkedin.com/in/eduardofaezanchet/" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="https://github.com/EduardoFae210" target="_blank" rel="noreferrer">GitHub</a>
+        <ol class="steps">
+          <li data-reveal><span class="mono">01</span><h3>Estudo o conceito</h3><p>Algoritmos, estruturas de dados, modelagem relacional: primeiro entendo o porquê.</p></li>
+          <li data-reveal><span class="mono">02</span><h3>Aplico num problema real</h3><p>Uma loja, uma turma, um inventário. Cada projeto nasce de uma necessidade concreta.</p></li>
+          <li data-reveal><span class="mono">03</span><h3>Testo e documento</h3><p>Valido entradas, testo os casos e explico no README o problema, as decisões e como rodar.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-tight" id="formacao">
+      <div class="container formacao">
+        <div class="section-head">
+          <p class="mono label" data-reveal>04 — Formação</p>
+          <h2 class="section-title" data-split>Bacharelado em <em>Ciência da Computação.</em></h2>
+          <p class="muted" data-reveal>Universidade de Passo Fundo (UPF) · 2026 — 2029 (previsão)<br>Ensino Médio concluído no Colégio Marista Conceição.</p>
+        </div>
+        <div class="disciplinas">
+          <div class="disc-group" data-reveal>
+            <h3>Programação e algoritmos</h3>
+            <p><span>Algoritmos e Programação</span><span>Estrutura de Dados I</span></p>
+          </div>
+          <div class="disc-group" data-reveal>
+            <h3>Dados e IA</h3>
+            <p><span>Banco de Dados I</span><span>Fundamentos de IA</span></p>
+          </div>
+          <div class="disc-group" data-reveal>
+            <h3>Sistemas e hardware</h3>
+            <p><span>Organização de Computadores</span><span>Lab. de Circuitos Digitais</span><span>Robótica Computacional</span></p>
+          </div>
+          <div class="disc-group" data-reveal>
+            <h3>Web e usuário</h3>
+            <p><span>Web Lab</span><span>Interação Humano-Computador</span></p>
+          </div>
+          <div class="disc-group" data-reveal>
+            <h3>Matemática</h3>
+            <p><span>Álgebra Linear</span><span>Matemática Discreta</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight" id="proximos">
+      <div class="container">
+        <div class="section-head">
+          <p class="mono label" data-reveal>05 — Em construção</p>
+          <h2 class="section-title" data-split>O que vem <em>a seguir.</em></h2>
+        </div>
+        <div class="roadmap">
+          <div class="road" data-reveal><span class="mono pill">C++</span><h3>Estruturas de dados do zero</h3><p>Lista, pilha, fila, árvore e tabela hash, com testes automatizados e comparação de desempenho.</p></div>
+          <div class="road" data-reveal><span class="mono pill">Python · PostgreSQL</span><h3>API de cotações de grãos</h3><p>API REST com dados públicos, testes, Docker e integração contínua no GitHub Actions.</p></div>
+          <div class="road" data-reveal><span class="mono pill">IA</span><h3>Classificador de imagens</h3><p>Identificação de doenças em folhas a partir de fotos, aplicando Fundamentos de IA.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="mono label" data-reveal>06 — Contato</p>
+        <h2 class="contact-title" data-split>Vamos <em>conversar?</em></h2>
+        <p class="muted contact-text" data-reveal>Disponível manhã e tarde, presencial em Passo Fundo ou remoto.</p>
+        <div class="contact-row" data-reveal>
+          <a class="mail" href="mailto:eduardofae21@gmail.com">eduardofae21@gmail.com</a>
+          <button class="btn btn-ghost copy-button" type="button" data-email="eduardofae21@gmail.com">Copiar e-mail</button>
+        </div>
+        <div class="contact-links" data-reveal>
+          <a href="https://www.linkedin.com/in/eduardofaezanchet/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/EduardoFae210" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://goldimportss.com.br" target="_blank" rel="noreferrer">Gold Imports ↗</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container footer-content">
-      <p>© <span id="year"></span> Eduardo Faé Zanchet.</p>
-      <a href="#inicio">Voltar ao topo ↑</a>
-    </div>
+  <footer class="footer container">
+    <p>© <span id="year">2026</span> Eduardo Faé Zanchet</p>
+    <a href="#inicio">Voltar ao topo ↑</a>
   </footer>
 
   <div class="toast" role="status" aria-live="polite"></div>
