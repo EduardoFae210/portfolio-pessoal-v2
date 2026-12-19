@@ -306,3 +306,14 @@ html.motion-ready [data-reveal], html.motion-ready [data-split], html.motion-rea
   .feature-invertido .feature-media { order: 0; }
   .feature + .feature { margin-top: 80px; }
 }
+
+/* Card largo (Grafo Lab): terminal à esquerda, texto à direita */
+.card-wide { grid-column: 1 / -1; flex-direction: row; }
+.card-wide .card-term { flex: 0 0 44%; border-bottom: 0; border-right: 1px solid var(--line-soft); padding: 30px 28px; }
+.card-wide .card-body > p:not(.tag) { flex: none; }
+.card-wide .card-body { justify-content: center; padding: 30px 32px; }
+.card-links { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+@media (max-width: 900px) {
+  .card-wide { flex-direction: column; }
+  .card-wide .card-term { flex: none; border-right: 0; border-bottom: 1px solid var(--line-soft); }
+}
